@@ -1,0 +1,26 @@
+{
+    "id": "54619935",
+    "path": "~/Desktop/git/capesparrow-nest-site-selection/R/00_packages.R",
+    "project_path": "R/00_packages.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1763779644229.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "10,15",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1763782810,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1763782810328,
+    "read_only": false,
+    "read_only_alternatives": []
+}
