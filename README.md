@@ -6,7 +6,7 @@ Date: November 2025
 
 Overview
 
-This repository contains the full analytical workflow for HGTree-V, a study examining nest-site selection in the Cape Sparrow (Passer melanurus) along the Lower Kuiseb River in Namibia. The project evaluates how structural tree features (DBH, height, canopy cover, species) and social cues (nearest-neighbor nest presence and distance) predict the likelihood of nest placement. The full scientific paper (PDF) is located in the paper/ folder.
+This repository contains the full analytical workflow for HGTree-V, a study examining nest-site selection in the Cape Sparrow (Passer melanurus) along the Lower Kuiseb River in Namibia. The project assesses how structural tree features (DBH, height, canopy cover, and species) and social cues (nearest-neighbor nest presence and distance) influence the likelihood of nest placement. The full scientific paper (PDF) is located in the paper/ folder.
 
 Repository Structure
 
