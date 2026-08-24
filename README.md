@@ -1,7 +1,7 @@
 HGTree-V: Ecological Drivers of Cape Sparrow (Passer melanurus) Nest-Site Selection
 
 Authors: Nielsen Baxley, Astoria Fox, Nelson Mendels |
-Analyst & Developer: Nelson Mendels
+Analyst & Developer: Nelson Mendels |
 Date: November 2025
 
 Overview
